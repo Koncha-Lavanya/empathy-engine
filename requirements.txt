@@ -1,0 +1,3 @@
+flask
+textblob
+pyttsx3

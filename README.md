@@ -1,5 +1,4 @@
 # 🎙 The Empathy Engine
-
 An AI-powered service that detects the emotion in a text input and speaks it back using a dynamically modulated voice that matches the detected feeling.
 
 
@@ -90,7 +89,6 @@ It will ask you to type text and save the audio as `output.wav`.
 ### Granular Emotions (Bonus Feature)
 - 5 emotion categories instead of just 3 (Excited + Frustrated added)
 
----
 
 ##  Dependencies
 
@@ -100,7 +98,11 @@ It will ask you to type text and save the audio as `output.wav`.
 | pyttsx3   | Offline text-to-speech engine  |
 | flask     | Web interface                  |
 
----
+
+## Screenshots
+
+[Screenshot 1] (screenshot1.png)
+[Screenshot 2] (screenshot2.png)
 
 ##  System Notes
 
